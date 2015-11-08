@@ -2,3 +2,5 @@
 * [Seaborn/ggplot styles in Matplotlib](http://nbviewer.ipython.org/github/clbarnes/plotstyles/blob/master/plotstyles.ipynb)
 
 Updating themes: [release v2 expected in next couple of months](https://github.com/matplotlib/matplotlib/milestones/next%20major%20release%20(2.0))
+
+* ngoldbaum on `freenode#matplotlib`: new theme [not decided on yet](http://bikeshed.org) (8/11/15)
