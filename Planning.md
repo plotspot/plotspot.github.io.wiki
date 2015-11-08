@@ -61,7 +61,8 @@ Docs to look at:
 * [Jekyll Collections](http://jekyllrb.com/docs/collections/)
   * [explained here](http://ben.balter.com/2015/02/20/jekyll-collections/)
 * [Front matter directory-wide defaults](http://jekyllrb.com/docs/configuration/#front-matter-defaults)
-* [Using `_data` to ](http://jekyllrb.com/docs/datafiles/)
+* [Using `_data` to](http://jekyllrb.com/docs/datafiles/) ...? 
+  * Seems like collections may be an alternative to (and better than) `_data` (?)
 
 ## Liquid
 
