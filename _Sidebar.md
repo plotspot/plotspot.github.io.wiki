@@ -1,4 +1,4 @@
-* Home
+* [Home](https://github.com/plotspot/plotspot.github.io/wiki/Home)
 * [Planning](https://github.com/plotspot/plotspot.github.io/wiki/Planning)
 
 ### Python
