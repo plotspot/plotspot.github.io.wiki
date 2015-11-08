@@ -86,3 +86,9 @@ Docs to look at:
   {% endif %}
 {% endfor %}
 ```
+
+## Webapp
+
+[Guide for JS webapps](http://9elements.com/io/index.php/hybrid-javascript-apps/) (in favour of traditional URLs).
+
+* See how e.g. [talk.jekyllrb.com](https://talk.jekyllrb.com/t/announcement-retiring-jekyll-paginate/1004/9) handle it (comment highlighted in URL when scrolling)
