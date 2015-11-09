@@ -1,1 +1,1 @@
-* [Scatter](http://docs.ggplot2.org/0.9.3/geom_point.html)
+* [Variations on scatter plots](http://docs.ggplot2.org/0.9.3/geom_point.html)
