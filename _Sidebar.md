@@ -1,5 +1,6 @@
 * [Home](https://github.com/plotspot/plotspot.github.io/wiki/Home)
 * [Planning](https://github.com/plotspot/plotspot.github.io/wiki/Planning)
+  * [Plan](https://github.com/plotspot/plotspot.github.io/wiki/Plan)
 
 ### [Python](https://github.com/plotspot/plotspot.github.io/wiki/Python)
 
