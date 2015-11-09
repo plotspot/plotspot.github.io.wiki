@@ -1,1 +1,1 @@
-* [R Graph Catalog](http://shiny.stat.ubc.ca/r-graph-catalog/)
+* [R Graph Catalog](http://shiny.stat.ubc.ca/r-graph-catalog/) ([GitHub](https://github.com/jennybc/r-graph-catalog))
