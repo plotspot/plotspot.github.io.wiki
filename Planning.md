@@ -1,6 +1,6 @@
-## freenode#jekyll chat log 8/11/15
+### freenode#jekyll chat log 8/11/15
 
-`<lmmx>` so my site is http://plotspot.github.io - a catalogue of graphs (etc) and the code that generates them, in the style of the R Graph Catalog (but multi language/library). I have a general idea for the file tree (important part being http://git.io/v80Ii) but the idea of writing it programmatically is a bit of an open question  
+<sub>`<lmmx>` so my site is http://plotspot.github.io - a catalogue of graphs (etc) and the code that generates them, in the style of the R Graph Catalog (but multi language/library). I have a general idea for the file tree (important part being http://git.io/v80Ii) but the idea of writing it programmatically is a bit of an open question  
 `<jekyllrb>` Title: plotspot (at plotspot.github.io)  
 `<lmmx>` I just watched [the Jekyll v3 announcement talk](http://www.staticwebtech.com/presentations/launching-jekyll-3.0/), I think Parker M mentioned that it's difficult at the moment to use the same generic iterator method as you do with _posts for other things (e.g. _plots in my case)  
 `<lmmx>` I just put a test file in a subdirectory of _includes and it seems to be accessible to {% include filename.html %} so I was thinking perhaps I should write html files there, "for plot in each folder of _plots, read the YML file and determine if there's code/images present for each language and library"  
@@ -54,7 +54,7 @@
 `<osfameron>` but don't take my word for anything (I basically started using Jekyll *seriously* about a week ago :-)  
 `<osfameron>` good luck with that anyway, looks like a good project  
 \* osfameron heads off to bed  
-`<lmmx>` it's fine, been very helpful, cheers
+`<lmmx>` it's fine, been very helpful, cheers</sub>
 
 Docs to look at:
 
