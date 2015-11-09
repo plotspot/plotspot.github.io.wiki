@@ -4,8 +4,9 @@
 ### Python
 
 * [Matplotlib](https://github.com/plotspot/plotspot.github.io/wiki/Matplotlib)
-* [Seaborn](https://github.com/plotspot/plotspot.github.io/wiki/Seaborn)
-* [ggplot](https://github.com/plotspot/plotspot.github.io/wiki/ggplot)
+  * [Seaborn](https://github.com/plotspot/plotspot.github.io/wiki/Seaborn)
+  * [ggplot](https://github.com/plotspot/plotspot.github.io/wiki/ggplot)
+  * [Prettyplotlib](https://github.com/plotspot/plotspot.github.io/wiki/Prettyplotlib)
 * [Bokeh](https://github.com/plotspot/plotspot.github.io/wiki/Bokeh)
 * [Vincent](https://github.com/plotspot/plotspot.github.io/wiki/Vincent)
 
