@@ -70,21 +70,47 @@ Docs to look at:
 * [For loop: wrap every 2 posts in a `div`: ](http://stackoverflow.com/questions/20924471/for-loop-wrap-every-two-posts-in-a-div)
 
 ```
-{% for plot in site.plots %}
+<div class="4u$ 12u$(mobile)">
+{% for plot in plots %}
   {% assign loopindex = forloop.index | modulo: 3 %}
   {% if loopindex == 1 %}
-    <div class="4u$ 12u$(mobile)">
-  {% endif %}
     <article class="item">
     <a href="#{{ plot.title | slugify }}" class="image fit"><img src="images/{% plot.image %}" alt="" /></a>
     <header>
       <h3>{{ plot.title }}</h3>
     </header>
     </article>
-  {% if loopindex == 1 %}
-    </div>
   {% endif %}
 {% endfor %}
+</div>
+
+<div class="4u$ 12u$(mobile)">
+{% for plot in plots %}
+  {% assign loopindex = forloop.index | modulo: 3 %}
+  {% if loopindex == 2 %}
+    <article class="item">
+    <a href="#{{ plot.title | slugify }}" class="image fit"><img src="images/{% plot.image %}" alt="" /></a>
+    <header>
+      <h3>{{ plot.title }}</h3>
+    </header>
+    </article>
+  {% endif %}
+{% endfor %}
+</div>
+
+<div class="4u$ 12u$(mobile)">
+{% for plot in plots %}
+  {% assign loopindex = forloop.index | modulo: 3 %}
+  {% if loopindex == 0 %}
+    <article class="item">
+    <a href="#{{ plot.title | slugify }}" class="image fit"><img src="images/{% plot.image %}" alt="" /></a>
+    <header>
+      <h3>{{ plot.title }}</h3>
+    </header>
+    </article>
+  {% endif %}
+{% endfor %}
+</div>
 ```
 
 ## Webapp
