@@ -67,7 +67,7 @@ Docs to look at:
 ## Liquid
 
 * [Liquid for programmers](https://github.com/Shopify/liquid/wiki/Liquid-for-Programmers): Create your own filters, tags, and tag blocks
-* [For loop: wrap every 2 posts in a `div`: ](http://stackoverflow.com/questions/20924471/for-loop-wrap-every-two-posts-in-a-div)
+* For loop: sequentially wrap posts in 3 `div` columns: [adapted from:](http://stackoverflow.com/questions/20924471/for-loop-wrap-every-two-posts-in-a-div)
 
 ```
 <div class="4u$ 12u$(mobile)">
