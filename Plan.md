@@ -4,3 +4,4 @@
   * if the [bottom] code directory (Julia/MATLAB/ggplot2/seaborn..., i.e. not R/Python) is empty, then generate an `active: false` setting for that specifically. Links will be greyed out (or link to contribution page on GitHub).
 
 * site will not generate in Jekyll 3... yet? May hear news very soon... If not, can un-`.gitignore` the `_site` folder and use it as `source` parameter in `_config.yml`
+* [Popups (overlays)](http://w2ui.com/web/demo/popup)
